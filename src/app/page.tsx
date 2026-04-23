@@ -92,7 +92,7 @@ export default function Home() {
             To Do List
           </h1>
           <p className="text-sm text-zinc-600 sm:text-base">
-            Fast, local, and focused for justDice.
+            Stores your data in your browser{"'"}s local storage
           </p>
         </header>
 
